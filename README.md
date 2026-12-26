@@ -180,7 +180,7 @@ philosophy: Build. Learn. Explore. Repeat.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=263C32&text=AGROPULSE&fontSize=25&fontColor=E5DECF&desc=Precision%20Agriculture&descSize=12&descAlignY=75" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=263C32&text=DRONE MONITORING&fontSize=25&fontColor=E5DECF&desc=Precision%20Agriculture&descSize=12&descAlignY=75" width="100%"/>
 
 </div>
 
