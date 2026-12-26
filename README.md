@@ -184,35 +184,6 @@ philosophy: Build. Learn. Explore. Repeat.
 
 </div>
 
-### 🌱 AgroPulse & AgriRover
-
-An intelligent precision agriculture system combining soil nutrient analysis with automated fertilizer application.
-
-**Key Features**
-
-- Soil nutrient monitoring
-- Precision fertilizer application
-- Autonomous rover
-- IoT monitoring dashboard
-
-**Tech Stack**
-
-`ESP32` `Python` `IoT` `React`
-
-<a href="YOUR_AGROPULSE_REPO">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-263C32?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=263C32&text=DRONE%20MONITOR&fontSize=23&fontColor=E5DECF&desc=Intelligent%20Monitoring&descSize=12&descAlignY=75" width="100%"/>
-
-</div>
-
 ### 🚁 Drone Monitoring System
 
 An IoT-based drone monitoring system designed for real-time environmental and flight parameter monitoring.
