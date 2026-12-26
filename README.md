@@ -177,34 +177,44 @@ philosophy: Build. Learn. Explore. Repeat.
 <tr>
 
 <td width="50%" valign="top">
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=263C32&height=100&section=header&text=DRONE%20MONITORING&fontSize=24&fontColor=E5DECF&fontAlignY=46&desc=Precision%20Agriculture&descSize=11&descAlignY=75"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=263C32&text=DRONE%20MONITORING&fontSize=25&fontColor=E5DECF&desc=Intelligent%20Flight%20Monitoring&descSize=12&descAlignY=75" width="100%"/>
 
 </div>
-</td>
 
-### 🚁 Drone Monitoring System
+<h3>🚁 Drone Monitoring System</h3>
 
-An IoT-based drone monitoring system designed for real-time environmental and flight parameter monitoring.
+An IoT-based drone monitoring system designed for real-time flight monitoring, environmental data collection and intelligent surveillance.
 
-**Key Features**
+<b>Key Features</b>
 
-- Live camera streaming
-- Environmental monitoring
-- GPS tracking
-- Real-time dashboard
+<ul>
+  <li>Real-time drone monitoring</li>
+  <li>Live camera streaming</li>
+  <li>GPS-based location tracking</li>
+  <li>Environmental data monitoring</li>
+  <li>AI-based crash prediction (planned)</li>
+</ul>
 
-**Tech Stack**
+<b>Tech Stack</b>
 
-`ESP32` `ESP32-CAM` `Python` `IoT`
+<br/><br/>
 
-<a href="YOUR_DRONE_REPO">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-263C32?style=for-the-badge&logo=github&logoColor=white"/>
+<code>ESP32</code>
+<code>Python</code>
+<code>IoT</code>
+<code>Arduino</code>
+<code>Machine Learning</code>
+
+<br/><br/>
+
+<a href="YOUR_PROJECT_REPOSITORY_URL">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-263C32?style=for-the-badge&logo=github&logoColor=E5DECF"/>
 </a>
 
 </td>
-
 </tr>
 
 <tr>
