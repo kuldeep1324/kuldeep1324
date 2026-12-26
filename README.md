@@ -177,12 +177,12 @@ philosophy: Build. Learn. Explore. Repeat.
 <tr>
 
 <td width="50%" valign="top">
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=263C32&text=DRONE MONITORING&fontSize=25&fontColor=E5DECF&desc=Precision%20Agriculture&descSize=12&descAlignY=75" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=263C32&height=100&section=header&text=DRONE%20MONITORING&fontSize=24&fontColor=E5DECF&fontAlignY=46&desc=Precision%20Agriculture&descSize=11&descAlignY=75"/>
 
 </div>
+</td>
 
 ### 🚁 Drone Monitoring System
 
