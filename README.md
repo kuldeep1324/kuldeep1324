@@ -55,27 +55,6 @@
 
 <br/>
 
-```yaml
-name: Kuldeep Rajak
-education: B.Tech - Internet of Things
-role: Full Stack Developer
-aspiration: AI Engineer
-
-currently_learning:
-  - Artificial Intelligence
-  - Machine Learning
-  - Data Structures and Algorithms
-  - System Design
-
-interests:
-  - Intelligent Systems
-  - Full Stack Development
-  - Embedded Systems
-  - Travelling and Mountains
-
-philosophy: Build. Learn. Explore. Repeat.
-```
-
 - 🌱 Passionate about building real-world intelligent systems.
 - 💻 Developing scalable and user-friendly full-stack applications.
 - 🧠 Exploring Artificial Intelligence and Machine Learning.
